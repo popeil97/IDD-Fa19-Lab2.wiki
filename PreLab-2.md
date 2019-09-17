@@ -1,5 +1,5 @@
-[Page 1](Sketch_1)
+[Page 1](Sketch_1.png)
 
-[Page 2](Sketch_2)
+[Page 2](Sketch_2.png)
 
-[Page 3](Sketch_3)
+[Page 3](Sketch_3.png)
